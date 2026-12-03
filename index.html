@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>포트폴리오</title>
+<script>
+/* ------------------------------------------------------------------
+   여기부터 "내용 끝" 표시까지만 고칩니다.
+   - 따옴표(" ") 안의 글자만 바꿉니다. 따옴표, 쉼표, 괄호는 그대로 둡니다.
+   - 항목을 늘리려면 { ... }, 한 덩어리를 복사해서 바로 아래에 붙입니다.
+   - 항목을 줄이려면 { ... }, 한 덩어리를 통째로 지웁니다.
+   - 고친 뒤 저장하고 브라우저에서 새로고침하면 바로 반영됩니다.
+   - 화면이 하얗게 비면 따옴표나 쉼표가 빠진 곳이 있는지 확인합니다.
+------------------------------------------------------------------ */
+const 내용 = {
+  // 강조색. 비워 두면 시안의 기본 색을 씁니다.
+  강조색: "",
+
+  이름: "김태한",
+  영문이름: "Kim Tae han",
+  직함: "통계데이터사이언스학과",
+  한줄소개: "하나를 다뤄도 근거를 확인합니다.",
+  분야: "데이터 분석 직무 · 설문 데이터 분석 · SPSS, Python, R",
+  소개글: "설문 데이터 분석에 관심이 있습니다. 인간관계 관련 자료를 주로 다뤘습니다. 데이터 분석 직무에 지원하고자 합니다.",
+  // 사진 파일을 이 HTML 파일과 같은 폴더에 두고 파일 이름을 적습니다. 비워 두면 이름 첫 글자가 나옵니다.
+  사진: "",
+
+  숫자: [
+    { 값: "1,010명", 설명: "설문 응답자" },
+    { 값: "17개", 설명: "분석 음악 장르" },
+    { 값: "48.61%", 설명: "음악 점수 기반 추천 적중률" }
+  ],
+
+  프로젝트제목: "프로젝트",
+  프로젝트: [
+    {
+      제목: "MBTI에 따른 음악 추천",
+      구분: "캡스톤디자인",
+      기간: "2026년 2학기",
+      요약: "설문에서 추정한 성격 지표와 음악 선호 응답을 활용해 장르 추천 방식을 검증했습니다.",
+      세부: [
+        ["문제", "설문으로 추정한 성격 지표가 음악 장르 추천에 도움이 되는지 확인했습니다."],
+        ["자료", "Kaggle의 Young People Survey(1,010행 × 150열)에서 성격 문항 57개와 음악 장르 17개의 응답을 분석했고, 군집분석에는 모든 장르에 답한 936명을 사용했습니다."],
+        ["방법", "응답을 수치화·역채점한 뒤 Ward와 K-means로 취향을 군집화하고, 추천 적중률(추천 장르에 4점 이상을 준 비율)을 5겹 교차검증으로 평가했습니다."],
+        ["결과", "전체 인기순 기준 적중률은 43.48%였습니다. 성격 지표 기반 추천의 적중률은 44.76%였습니다. 기준보다 1.28%p 높았습니다. 음악 점수 기반 추천의 적중률은 48.61%였습니다. 기준보다 5.13%p 높았습니다."],
+        ["내 역할", "2인 팀으로 수행했습니다. 팀원과 의논하며 데이터 전처리, 통계 분석, 추천 검증, 웹사이트 구현, 발표를 함께 진행했습니다."]
+      ],
+      링크: "",
+      링크이름: "[확인 필요: 공개 프로젝트 링크]"
+    }
+  ],
+
+  역량제목: "분석 도구",
+  역량: [
+    { 이름: "언어", 항목: ["Python", "R"] },
+    { 이름: "분석 방법", 항목: ["비모수 검정", "군집분석", "교차검증"] },
+    { 이름: "도구", 항목: ["SPSS"] }
+  ],
+
+  이력제목: "학력·수상·활동",
+  이력: [
+    { 기간: "2020년 1학기 입학 – 2027년 1학기 졸업 예정", 제목: "통계데이터사이언스학과", 기관: "[확인 필요: 학교명]", 설명: "주요 수강 과목은 캡스톤디자인, 빅데이터분석, 범주형자료분석, 응용회귀분석, VBA, 확률론, 수리통계학, 조사방법론입니다." }
+  ],
+
+  연락처: [
+    { 이름: "이메일", 표시: "taehang239@gmail.com", 주소: "mailto:taehang239@gmail.com" },
+    { 이름: "GitHub", 표시: "[확인 필요: GitHub 프로필 주소]", 주소: "" }
+  ]
+};
+/* ------------------------------ 내용 끝 ------------------------------ */
+</script>
+<style>
+:root { --accent: #c2410c; --bg: #ffffff; --side: #f4f1ec; --ink: #20201e; --sub: #6f6a62; --line: #e2ddd4; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); line-height: 1.7; word-break: keep-all;
+  font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; font-size: 16px; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.layout { display: grid; grid-template-columns: 340px 1fr; min-height: 100vh; }
+aside { background: var(--side); padding: 48px 36px; position: sticky; top: 0; height: 100vh; overflow-y: auto; border-right: 1px solid var(--line); }
+.photo { width: 120px; height: 120px; object-fit: cover; border-radius: 50%; display: block; }
+.photo-empty { display: flex; align-items: center; justify-content: center; background: var(--accent); color: #fff; font-size: 48px; font-weight: 700; }
+h1 { font-size: 34px; line-height: 1.2; margin: 22px 0 2px; letter-spacing: -.02em; }
+.en { color: var(--sub); margin: 0 0 12px; font-size: 15px; }
+.role { font-weight: 700; color: var(--accent); margin: 0 0 16px; font-size: 14.5px; }
+.lead { margin: 0 0 10px; font-weight: 600; }
+.field { font-size: 14px; font-weight: 700; margin: 0 0 10px; }
+.intro { margin: 0; color: var(--sub); font-size: 14.5px; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 26px 0; padding: 16px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.stats b { display: block; font-size: 19px; color: var(--accent); line-height: 1.3; }
+.stats span { font-size: 12px; color: var(--sub); line-height: 1.4; display: block; }
+aside h2 { font-size: 12px; letter-spacing: .12em; color: var(--sub); margin: 0 0 10px; }
+.contact { list-style: none; margin: 0; padding: 0; font-size: 14px; }
+.contact li { display: flex; gap: 10px; padding: 3px 0; }
+.c-name { color: var(--sub); width: 68px; flex: none; }
+.contact a { overflow-wrap: anywhere; }
+main { padding: 56px 64px 80px; max-width: 900px; }
+section { margin-bottom: 64px; }
+main h2 { font-size: 26px; margin: 0 0 28px; letter-spacing: -.02em; }
+main h2 i { font-style: normal; color: var(--accent); font-size: 14px; letter-spacing: .1em; display: block; }
+.line { position: relative; margin-left: 132px; padding-left: 32px; border-left: 2px solid var(--line); }
+.stop { position: relative; padding: 0 0 32px; }
+.stop:last-child { padding-bottom: 4px; }
+.stop::before { content: ""; position: absolute; left: -40px; top: 7px; width: 14px; height: 14px; border-radius: 50%; background: var(--bg); border: 3px solid var(--accent); }
+.when { position: absolute; left: -172px; top: 2px; width: 120px; text-align: right; font-size: 13.5px; color: var(--sub); font-variant-numeric: tabular-nums; line-height: 1.5; }
+.tag { display: inline-block; font-size: 12.5px; font-weight: 700; color: var(--accent); margin-bottom: 2px; }
+.stop h3 { font-size: 18px; line-height: 1.45; margin: 0 0 6px; }
+.stop p { margin: 0 0 8px; }
+.stop .org { color: var(--sub); font-size: 14.5px; margin: 0; }
+.detail { display: grid; grid-template-columns: 70px 1fr; gap: 3px 12px; margin: 10px 0; font-size: 14.5px; background: var(--side); border-radius: 8px; padding: 12px 16px; }
+.detail dt { color: var(--sub); }
+.detail dd { margin: 0; }
+.more { font-size: 14px; font-weight: 700; }
+.groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; }
+.group h3 { font-size: 16px; margin: 0 0 8px; padding-bottom: 8px; border-bottom: 2px solid var(--accent); }
+.group ul { margin: 0; padding: 0; list-style: none; font-size: 15px; }
+.group li { padding: 3px 0; }
+@media (max-width: 900px) {
+  .layout { grid-template-columns: 1fr; }
+  aside { position: static; height: auto; padding: 36px 24px; border-right: 0; }
+  main { padding: 40px 24px 60px; }
+  .line { margin-left: 8px; padding-left: 24px; }
+  .stop::before { left: -32px; }
+  .when { position: static; width: auto; text-align: left; margin-bottom: 2px; }
+}
+</style>
+</head>
+<body>
+<div id="page"></div>
+<script>
+// 아래는 화면을 그리는 부분입니다. 고치지 않아도 됩니다.
+const 글 = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const 목록 = (a, f) => (a || []).map(f).join("");
+if (내용.강조색) document.documentElement.style.setProperty("--accent", 내용.강조색);
+document.title = 내용.이름 + " 포트폴리오";
+const 사진 = () => 내용.사진
+  ? `<img class="photo" src="${글(내용.사진)}" alt="${글(내용.이름)} 사진">`
+  : `<div class="photo photo-empty">${글((내용.이름 || "").slice(0, 1))}</div>`;
+const 분야 = () => 내용.분야 ? `<p class="field">${글(내용.분야)}</p>` : "";
+const 세부표 = p => (p.세부 && p.세부.length)
+  ? `<dl class="detail">${목록(p.세부, d => `<dt>${글(d[0])}</dt><dd>${글(d[1])}</dd>`)}</dl>` : "";
+const 링크 = p => p.링크
+  ? `<a class="more" href="${글(p.링크)}" target="_blank" rel="noopener">${글(p.링크이름 || "자세히 보기")} ↗</a>` : "";
+const 연락처 = () => 목록(내용.연락처, c =>
+  `<li><span class="c-name">${글(c.이름)}</span><a href="${글(c.주소)}" target="_blank" rel="noopener">${글(c.표시)}</a></li>`);
+document.getElementById("page").innerHTML = `
+<div class="layout">
+  <aside>
+    ${사진()}
+    <h1>${글(내용.이름)}</h1>
+    <p class="en">${글(내용.영문이름)}</p>
+    <p class="role">${글(내용.직함)}</p>
+    <p class="lead">${글(내용.한줄소개)}</p>
+    ${분야()}
+    <p class="intro">${글(내용.소개글)}</p>
+    <div class="stats">${목록(내용.숫자, n => `<div><b>${글(n.값)}</b><span>${글(n.설명)}</span></div>`)}</div>
+    <h2>연락처</h2>
+    <ul class="contact">${연락처()}</ul>
+  </aside>
+  <main>
+    <section>
+      <h2><i>01</i>${글(내용.프로젝트제목)}</h2>
+      <div class="line">${목록(내용.프로젝트, p => `<article class="stop">
+        <div class="when">${글(p.기간)}</div>
+        <span class="tag">${글(p.구분)}</span>
+        <h3>${글(p.제목)}</h3>
+        <p>${글(p.요약)}</p>
+        ${세부표(p)}${링크(p)}
+      </article>`)}</div>
+    </section>
+    <section>
+      <h2><i>02</i>${글(내용.이력제목)}</h2>
+      <div class="line">${목록(내용.이력, r => `<div class="stop">
+        <div class="when">${글(r.기간)}</div>
+        <h3>${글(r.제목)}</h3>
+        <p class="org">${글(r.기관)}</p>
+        ${r.설명 ? `<p class="org">${글(r.설명)}</p>` : ""}
+      </div>`)}</div>
+    </section>
+    <section>
+      <h2><i>03</i>${글(내용.역량제목)}</h2>
+      <div class="groups">${목록(내용.역량, g => `<div class="group"><h3>${글(g.이름)}</h3><ul>${목록(g.항목, x => `<li>${글(x)}</li>`)}</ul></div>`)}</div>
+    </section>
+  </main>
+</div>`;
+</script>
+</body>
+</html>
